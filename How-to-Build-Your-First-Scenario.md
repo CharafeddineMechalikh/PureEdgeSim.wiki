@@ -89,3 +89,8 @@ If your scenario involves a specific mobility model, you can follow example 1, a
 ### Custom Energy Model
 
 Similar to the custom mobility model, you can follow example 2 to see how to add your energy model. If you don't add it, pureEdgeSim will use the default one. 
+
+### Choosing the Right Architecture
+
+Don't forget to select the right architecture (combination of computing paradigms), for more information go to: 
+[Building Your Scenario : Choosing Your Architecture / Computing Paradigms](https://github.com/CharafeddineMechalikh/PureEdgeSim/wiki/Building-Your-Scenario-:-Choosing-Your-Architecture---Computing-Paradigms)
