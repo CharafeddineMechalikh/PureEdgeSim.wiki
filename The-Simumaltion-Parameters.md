@@ -64,3 +64,7 @@ The simulation parameters can be found under the `settings/` folder, in the `sim
 |`consumed_energy_per_bit`         |Double|>= 0         |The enregy consumed when transferring 1 bit (in wh)                |
 |`amplifier_dissipation_free_space`|Double|>= 0         |The energy consumed by the amplifier in free space channel  (in wh)|
 |`amplifier_dissipation_multipath` |Double|>= 0         |The energy consumed by the amplifier in multipath channel  (in wh) |
+
+Learn on how to increase the simulation accuracy, or how to decrease the simulation time from here:
+
+[How to Reduce the Simulation Time](https://github.com/CharafeddineMechalikh/PureEdgeSim/wiki/How-to-Reduce-the-Simulation-Time)
