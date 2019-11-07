@@ -94,3 +94,8 @@ Similar to the custom mobility model, you can follow example 2 to see how to add
 
 Don't forget to select the right architecture (combination of computing paradigms), for more information go to: 
 [Building Your Scenario : Choosing Your Architecture / Computing Paradigms](https://github.com/CharafeddineMechalikh/PureEdgeSim/wiki/Building-Your-Scenario-:-Choosing-Your-Architecture---Computing-Paradigms)
+
+### Adding a Custom Load Balancing/ Tasks Orchestration Algorithm
+
+To evaluate your load balancing / tasks orchestration algorithm, you need to implement it in PureEdgeSim. Fo more information about how to implement it vesit:
+[Building Your Scenario : The Load Balancing/Tasks Orchestration Algorithm](https://github.com/CharafeddineMechalikh/PureEdgeSim/wiki/Building-Your-Scenario-:-The-Load-Balancing-Algorithm)
