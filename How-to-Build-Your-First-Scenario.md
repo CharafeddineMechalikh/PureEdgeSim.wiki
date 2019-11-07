@@ -30,4 +30,6 @@ You will find more information about the `edge_devices.xml` file and how to mode
 
 This file describes the Fog datacenters that will be generated during the simulation. However, unlike the Edge devices file, this file contains the Fog datacenters that need to be generated instead of their types. Therefore, if the user wants to generate 4 different servers, he must include each one of them in the file. Each datacenter is characterised by its compuitng capacity, its energy consumption, its location, and its hosts. Each host has a set of Virtual machines with a specified computing capacity. These virtual machines are responsible for executing the offloading tasks.
 
-*   The `Cloud datacenters xml` file:  This file describes the Cloud datacenters that will be generated during the simulation (similar to that of Fog servers). 
+*   The `Cloud datacenters xml` file:  
+
+This file describes the Cloud datacenters that will be generated during the simulation (similar to that of Fog servers). 
