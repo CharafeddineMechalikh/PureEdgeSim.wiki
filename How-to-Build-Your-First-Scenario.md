@@ -84,11 +84,11 @@ You will find more information about the `edge_devices.xml` file and how to mode
 
 ### Custom Mobility Model
 
-If your scenario involves a specific mobility model, you can follow example 1, and implement your custom model. Remember to edit the `edge_devices.xml` file in order to specify which devices are mobile or not. If you don't add a custom mobility model, PureEdgeSim will use the default one.
+If your scenario involves a specific mobility model, you can follow example 2 (under the `examples/` folder and implement your custom model. Remember to edit the `edge_devices.xml` file in order to specify which devices are mobile or not. If you don't add a custom mobility model, PureEdgeSim will use the default one.
 
 ### Custom Energy Model
 
-Similar to the custom mobility model, you can follow example 2 to see how to add your energy model. If you don't add it, pureEdgeSim will use the default one. 
+Similar to the custom mobility model, you can follow example 3 to see how to add your energy model. If you don't add it, pureEdgeSim will use the default one. 
 
 ### Choosing the Right Architecture
 
