@@ -3,14 +3,8 @@
  1. **Download the zip file from github.**
  
  2. **Import the project to your IDE** (New -> Java Project -> Unselect "Use default location" -> and then chose the PureEdgeSim folder)
- 
- Wait (1 or 2 minutes) for the dependencies to be downlaoded (you need internet connection).
- 
- Once the required libriaries are downloaded the errors will disappear, and you can use the simulator.
- 
-If the errors don't disappear after few minutes, you need to add maven to your IDE, or simply add the required libraries manually( you can find them [here](https://drive.google.com/open?id=1tc3_1UnIYO0AtAXDVf18AHj5g8MdFMNs) )
 
-To add the downloaded libraries tot he project, follow the tutorial here : [How to Add JARs to Project Build Paths in Eclipse (Java)](https://www.wikihow.com/Add-JARs-to-Project-Build-Paths-in-Eclipse-(Java)).  
+ Right click on the project folder (PureEdgeSim-Master), select "configure", then select "convert to maven project", and make sure that maven is added to your IDE (if not you need to add maven to your IDE before doing this). Wait (1 or 2 minutes) for the dependencies to be downloaded (you need internet connection).  Once the required libriaries are downloaded the errors will disappear, and you can use the simulator.
  
  3. **Launch the `MainApplication.java` class**, to launch the simulation and to test PureEdgeSim.
   
