@@ -1,4 +1,4 @@
-# Downloading andRunning PureEdgeSim for the First Time
+# Downloading and Running PureEdgeSim for the First Time
 
  1. **Download the zip file from github.**
  
