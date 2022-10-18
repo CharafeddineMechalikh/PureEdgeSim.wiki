@@ -16,11 +16,11 @@ The second is Platform-as-a-Service (PaaS), which in contrast, enables applicati
 
 ![image](https://user-images.githubusercontent.com/46229052/196403563-0b04fcdc-5696-469c-82a0-774ab79710bc.png)
 
-**Figure ‎1.1 ** Cloud services classification based on the application stack
+**Figure ‎1.1** Cloud services classification based on the application stack
 
 Finally, the last one is Software-as-a-Service (SaaS). Let us imagine that the same user is ready to invest extra money to get complete software, but he or she is not interested in dealing with software issues, including socket management, database scalability, etc. SaaS offers an environment that allows him or her to centrally host his or her application without having to install the software manually. These scenarios show that cloud services may be used for a multitude of use cases by different users. The relationship between these service models and the supporting cloud infrastructure is shown in Figure ‎1.1, which indicates the layer of the application stack maintained by the cloud provider. 
 
-**Figure ‎1.2 ** Cloud provisioning based on the application demand. Adapted from (Armbrust et al., 2010)
+**Figure ‎1.2** Cloud provisioning based on the application demand. Adapted from (Armbrust et al., 2010)
 
 **1.2.1.2	Cloud Resource Provisioning **
 
