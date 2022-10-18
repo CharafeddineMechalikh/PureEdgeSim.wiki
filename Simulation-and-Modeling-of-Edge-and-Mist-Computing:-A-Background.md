@@ -14,11 +14,13 @@ Cloud computing was a huge success on today’s Internet. It has opened up many 
 Cloud provides multiple service models from which developers may choose one based on their application requirements. The first model is Infrastructure-as-a-Service (IaaS). It enables cloud users to benefit from direct access to computing infrastructures for computation, networking, and storage (Dillon et al., 2010). If a user wants to build an IoT-based system to monitor and control greenhouses, he or she heads to a cloud provider to acquire an IaaS for his or her system. He or she can then configure the IaaS, which is often proposed as a stand-alone virtual machine (VM), according to his or her need. Infrastructure control (IaaS) enables him or her to customize hardware setup, like RAM capacity and the number of CPU cores, as well as systems-level software. 
 The second is Platform-as-a-Service (PaaS), which in contrast, enables applications development by providing full support for software lifecycle, typically through middleware, for managing and configuring software. When a user is not interested in configuring the infrastructure, managing, and customizing software and hardware can hamper his or her productivity. Now, he or she could contemplate using PaaS proposed by any cloud provider for his or her business. PaaS takes care of the low-level supporting processes and lets him or her only manage software specific for his or her IoT interactions. In addition, PaaS providers generally propose solutions to manage databases and scaling applications easily.
 
-![image](https://user-images.githubusercontent.com/46229052/196403563-0b04fcdc-5696-469c-82a0-774ab79710bc.png)
+![image](https://user-images.githubusercontent.com/46229052/196416530-b804fba3-8c9d-42ca-af1e-b532ac2ff4dc.png)
 
 **Figure ‎1.1** Cloud services classification based on the application stack
 
 Finally, the last one is Software-as-a-Service (SaaS). Let us imagine that the same user is ready to invest extra money to get complete software, but he or she is not interested in dealing with software issues, including socket management, database scalability, etc. SaaS offers an environment that allows him or her to centrally host his or her application without having to install the software manually. These scenarios show that cloud services may be used for a multitude of use cases by different users. The relationship between these service models and the supporting cloud infrastructure is shown in Figure ‎1.1, which indicates the layer of the application stack maintained by the cloud provider. 
+
+![image](https://user-images.githubusercontent.com/46229052/196416607-c67f0b22-8b0e-4a6a-9203-894c15205aec.png)
 
 **Figure ‎1.2** Cloud provisioning based on the application demand. Adapted from (Armbrust et al., 2010)
 
@@ -62,6 +64,7 @@ Cloud maturity has led it to become a vital partner for mobile computing. Combin
 ### 1.2.6	Edge Computing
 
 Like fog, edge computing moves storage and processing to the network edge near connected devices. It should be noted that the edge is by no means situated on IoT devices. Instead, it is one or sometimes a few hops away from them. Open Edge Computing Initiative (2019) defined edge computing as a computing model that provides storage and computing resources close to users via small-scale data centers and through open, standardized mechanisms. While it may seem similar to fog computing in the sense that both push processing and storage to the network’s periphery, these computing models are quite different. The Open Fog Consortium stated that edge computing is sometimes mislabeled as “fog computing”. According to this consortium, fog computing is hierarchical and aims to achieve a seamless continuum of services by providing computing, storage, networking, and control along the data path from the things to the cloud, in contrast to edge computing that views the network edge as an isolated system (see Figure‎ 1.3). 
+
 ![image](https://user-images.githubusercontent.com/46229052/196403692-42c77883-8a85-4a86-89c9-c54a170fbacd.png)
 
 **Figure ‎1.3** The deployment location of edge computing and the related models
@@ -99,7 +102,11 @@ Geo-distribution | ✓ |   |   | ✓ | ✓ | ✓ | ✓ |   |  
 Heterogeneity support | ✓ |   |   |   | ✓ |   | ✓ | ✓ | ✓
 
 
-It is noteworthy that the terms “fog”, “cloudlets”, “mist”, and “edge” have been referred to interchangeably in various papers since all of them have the term “edge” in common. The telecommunication industry typically uses the same term “edge” to refer to RANs, base stations, and Internet Service Providers (ISP). In IoT, however, it is currently employed to refer to the local network in which IoT devices and sensors are situated (Reale, 2017). Simply put, the so-called “edge” represents the next hop up from IoT devices but not these devices themselves, like IoT gateways and access points. On the other hand, when computation is performed on IoT devices themselves, it is called mist computing. 
+It is noteworthy that the terms “fog”, “cloudlets”, “mist”, and “edge” have been referred to interchangeably in various papers since all of them have the term “edge” in common. The telecommunication industry typically uses the same term “edge” to refer to RANs, base stations, and Internet Service Providers (ISP). In IoT, however, it is currently employed to refer to the local network in which IoT devices and sensors are situated (Reale, 2017). Simply put, the so-called “edge” represents the next hop up from IoT devices but not these devices themselves, like IoT gateways and access points. On the other hand, when computation is performed on IoT devices themselves, it is called mist computing. The classification of all these computing models and their overlap is shown in Figure ‎1.4. 
+
+![image](https://user-images.githubusercontent.com/46229052/196416820-a36f2970-00a8-4379-9fcd-e63e4e33fde4.png)
+
+**Figure ‎1.4** The classification of the discussed computing paradigms. Adapted from (Yousefpour et al., 2019).
 
 Nonetheless, for the purposes of this dissertation, edge computing is employed as a concept that encompasses all the aforementioned computing models, as all of them seek to push computing more or less towards the edge of the network (refer to Figure‎1.3). PureEdgeSim (or Pure Edge Simulator, as the name suggests) is quite versatile in terms of modeling all sorts of distributed topologies and computing paradigms, even pure peer-to-peer ones.
 
